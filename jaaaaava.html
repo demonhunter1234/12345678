@@ -1,0 +1,26 @@
+<html>
+    <body>
+        <P id="STUDENT"></P>
+        <script>
+
+            class STUDENT {
+                constructor (name, year){
+
+                    this.name=name;
+                    this.year=year;
+
+                }
+                age (){ 
+
+                let date =new Date()
+                return date.getFullYear()-this.year;}
+            }
+
+            STUDENT=new STUDENT("Lisa", " 2012");
+            document.getElementById("STUDENT").innerHTML=
+            "my name is "+STUDENT.name +" i was born in the year of "+STUDENT.year + 
+           " and my age is "+STUDENT.age();
+
+        </script>
+    </body>
+</html>
